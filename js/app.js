@@ -15,6 +15,43 @@ function atualizarDashboard() {
   if (elCursos) elCursos.textContent = cursosCadastrados.length;
   if (elMatriculas) elMatriculas.textContent = matriculas.length;
   if (elUsuarios) elUsuarios.textContent = usuarios.length;
+
+  const primeiroAluno = document.querySelector("#primeiro-aluno");
+  if (primeiroAluno) {
+    primeiroAluno.textContent = alunos.length > 0 ? alunos[0].nome : "Nenhum aluno cadastrado";
+  }
+
+  const listaAlunosDash = document.querySelector("#lista-alunos-dashboard");
+  if (listaAlunosDash) {
+    listaAlunosDash.textContent = "";
+    alunos.forEach((aluno) => {
+      const li = document.createElement("li");
+      li.className = "item-lista";
+      const nome = document.createElement("span");
+      nome.textContent = aluno.nome;
+      const curso = document.createElement("span");
+      curso.className = "status";
+      curso.textContent = aluno.curso || "Sem curso";
+      li.append(nome, curso);
+      listaAlunosDash.append(li);
+    });
+  }
+
+  const listaCursosDash = document.querySelector("#lista-cursos-dashboard");
+  if (listaCursosDash) {
+    listaCursosDash.textContent = "";
+    cursosCadastrados.forEach((curso) => {
+      const li = document.createElement("li");
+      li.className = "item-lista";
+      const nome = document.createElement("span");
+      nome.textContent = curso.nome;
+      const status = document.createElement("span");
+      status.className = `status ${curso.status === "ativo" ? "status-ativo" : "status-inativo"}`;
+      status.textContent = curso.status === "ativo" ? "Ativo" : "Inativo";
+      li.append(nome, status);
+      listaCursosDash.append(li);
+    });
+  }
 }
 
 function criarCardAluno(aluno) {
