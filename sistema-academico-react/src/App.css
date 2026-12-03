@@ -1,0 +1,278 @@
+/* CABEÇALHO */
+.cabecalho {
+  background: linear-gradient(135deg, #f4a6c9, #e96ba8, #d94b91);
+  color: #fff;
+  padding: 22px max(5%, calc((100% - 1200px) / 2));
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  box-shadow: 0 4px 15px rgba(217, 75, 145, 0.18);
+}
+
+.cabecalho h1 {
+  margin: 0;
+  font-size: 1.35rem;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.cabecalho p {
+  margin: 6px 0 0;
+  color: #fff0f7;
+  font-size: 0.95rem;
+}
+
+.cabecalho-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: #fff0f7;
+}
+
+/* NAVEGAÇÃO */
+.navegacao {
+  background: #fff;
+  border-bottom: 1px solid #f4d6e5;
+}
+
+.menu {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.menu a {
+  display: block;
+  padding: 15px 13px;
+  color: #c34e87;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.menu a:hover,
+.menu a:focus {
+  background: #ffe4f0;
+  color: #d63384;
+  border-radius: 8px;
+}
+
+/* CONTEÚDO PRINCIPAL (MOBILE-FIRST) */
+.app {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.painel {
+  background: #fff;
+  border: 1px solid #f3d5e4;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 5px 20px rgba(214, 92, 151, 0.08);
+}
+
+.painel h2 {
+  margin: 0 0 6px;
+  color: #d94b91;
+}
+
+.painel p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.cabecalho-secao {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.resumo-ano {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.resumo-ano p {
+  background: #fff0f7;
+  border: 1px solid #f3d5e4;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 0.9rem;
+  color: #a84478;
+}
+
+.resumo-ano strong {
+  color: #d94b91;
+}
+
+/* DASHBOARD GRID (MOBILE-FIRST: 1 COLUNA) */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+/* CARDS */
+.card {
+  background: #fffafd;
+  border: 1px solid #f2d3e3;
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: 0 3px 12px rgba(214, 92, 151, 0.07);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 18px rgba(214, 92, 151, 0.15);
+}
+
+.card h3 {
+  margin: 0;
+  color: #d94b91;
+  font-size: 1.05rem;
+}
+
+.card strong {
+  font-size: 2.1rem;
+  color: #e65b9e;
+  line-height: 1.1;
+}
+
+.card-legenda {
+  font-size: 0.85rem;
+  color: #a75c7e;
+}
+
+/* LISTAS DE ALUNOS E CURSOS */
+.listas-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.destaque-info {
+  margin-top: 6px;
+  margin-bottom: 16px;
+  padding: 10px 14px;
+  background: #fff0f7;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  color: #8c3f67;
+}
+
+.lista-registros {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item-lista {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background: #fffafd;
+  border: 1px solid #f2d3e3;
+  border-radius: 12px;
+  font-weight: 600;
+  color: #593b50;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.item-lista:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(214, 92, 151, 0.1);
+}
+
+/* STATUS E BADGES */
+.status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: #ffe5f0;
+  color: #bd4b83;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.status-ativo {
+  color: #43865d;
+  background: #e6f6eb;
+  font-weight: 700;
+}
+
+.status-inativo {
+  color: #8b7c85;
+  background: #f4edf1;
+}
+
+/* RODAPÉ */
+.rodape {
+  text-align: center;
+  padding: 18px;
+  background: #fce4ef;
+  color: #a75c7e;
+  font-size: 0.9rem;
+  border-top: 1px solid #f3d1e1;
+}
+
+.rodape p {
+  margin: 0;
+}
+
+/* RESPONSIVIDADE MOBILE-FIRST */
+@media (min-width: 768px) {
+  .cabecalho {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .cabecalho-secao {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .painel {
+    padding: 26px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .listas-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
