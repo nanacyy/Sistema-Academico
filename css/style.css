@@ -233,16 +233,20 @@ select:focus {
   font-size: .85rem;
 }
 
-.status-ativo {
-  color: #43865d;
-  background: #e6f6eb;
-  font-weight: bold;
+.status-ativo,
+.cabecalho .status-ativo {
+  color: #6f2da8;
+  background: #f3e6ff;
+  border: 1px solid #dcbef7;
+  font-weight: 700;
 }
 
-.status-inativo {
-  color: #8b7c85;
-  background: #f4edf1;
-  opacity: .85;
+.status-inativo,
+.cabecalho .status-inativo {
+  color: #c62839;
+  background: #fde4e8;
+  border: 1px solid #f6bcc4;
+  font-weight: 700;
 }
 
 .destaque {
